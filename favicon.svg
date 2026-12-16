@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" fill="#080B09"/>
+  <g transform="translate(48,94.5) scale(0.7598)">
+    <defs>
+      <linearGradient id="ig-grad0" x1="72.71" y1="9.62" x2="38.71" y2="127.62" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#00C07A"/><stop offset="1" stop-color="#00703F"/>
+      </linearGradient>
+      <linearGradient id="ig-grad1" x1="145.67" y1="30.64" x2="111.67" y2="148.64" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#00C07A"/><stop offset="1" stop-color="#00703F"/>
+      </linearGradient>
+      <linearGradient id="ig-grad2" x1="212.36" y1="49.86" x2="178.36" y2="167.86" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#00C07A"/><stop offset="1" stop-color="#00703F"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#ig-grad0)" d="M33.53,30.32h31.21v122.2h-31.21V30.32Z"/>
+    <path fill="url(#ig-grad1)" d="M119.44,30.32h-24.61l-23.04,57.4v64.81h7.51l6.44-17.67h42.44l5.95,17.67h33.85L119.44,30.32ZM94.33,110.08l12.55-41.78h.5l12.55,41.78h-25.6Z"/>
+    <path fill="url(#ig-grad2)" d="M200.21,127.42c-20.31,0-32.86-17.84-32.86-36.33,0-17.34,11.73-35.67,32.7-35.67,16.84,0,26.09,12.22,29.56,21.3h32.7c-3.3-19.16-23.78-48.72-62.09-48.72-29.4,0-50.22,17.34-59.17,38.93l32.72,82.36c7.97,3.53,16.98,5.54,26.78,5.54,29.56,0,54.66-19.16,61.76-48.06h-32.7c-1.98,4.29-9.91,20.64-29.4,20.64Z"/>
+  </g>
+</svg>
