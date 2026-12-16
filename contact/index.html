@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — IAC Agency</title>
+<meta name="description" content="Get in touch with IAC Agency about branding, creative production, or executive leadership development.">
+<link rel="canonical" href="https://iacagency.io/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IAC Agency">
+<meta property="og:title" content="Contact — IAC Agency">
+<meta property="og:description" content="Get in touch with IAC Agency about branding, creative production, or executive leadership development.">
+<meta property="og:url" content="https://iacagency.io/contact/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=optional" rel="stylesheet">
+<style>
+  :root{
+    --ink:#080B09;
+    --moss:#B9F7D4;
+    --paper:#E9E9DC;
+    --muted:#B9F7D4;
+    --faint:#626C72;
+    --gold:#009B58;
+    --focus:#00DDA0;
+    --copper:#C78B56;
+    --font-display:'Bebas Neue', sans-serif;
+    --font-ui:'Archivo', system-ui, sans-serif;
+    --font-mono:'Space Mono', 'Courier New', monospace;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--paper);
+    font-family:var(--font-ui);
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:rgba(0,155,88,.22); color:var(--paper); }
+
+  .page{
+    max-width:640px;
+    margin:0 auto;
+    padding:36px 20px 70px;
+    position:relative;
+  }
+  .page::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:radial-gradient(ellipse 700px 420px at 50% -8%, rgba(92,148,100,.10), transparent 60%);
+    pointer-events:none;
+    z-index:0;
+  }
+  .page > *{ position:relative; z-index:1; }
+
+  .masthead{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:16px;
+  }
+  .masthead h1{
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:clamp(38px,9vw,80px);
+    line-height:.96;
+    letter-spacing:.02em;
+    text-transform:uppercase;
+    margin:0;
+    text-align:center;
+    color:var(--paper);
+  }
+  .masthead-rule{
+    width:75%;
+    height:2px;
+    border-radius:1px;
+    background:linear-gradient(90deg, rgba(0,221,160,0) 0%, rgba(0,221,160,.95) 50%, rgba(0,221,160,0) 100%);
+    box-shadow:0 0 14px 2px rgba(0,221,160,.4);
+    margin:14px auto 28px;
+  }
+  .masthead-logo{ width:52px; }
+  .masthead-logo svg{ display:block; width:100%; height:auto; }
+  .masthead-logo a{ display:block; }
+
+  .site-nav{ display:flex; gap:18px; justify-content:center; align-items:center; margin:0 0 40px; font-family:var(--font-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; }
+  .site-nav a{ color:var(--faint); text-decoration:none; transition:color .15s ease; }
+  .site-nav a:hover{ color:var(--moss); }
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--moss);
+    margin:0 0 18px;
+    text-align:center;
+  }
+  .lede{
+    font-family:var(--font-ui);
+    font-size:15px;
+    line-height:1.65;
+    color:var(--muted);
+    text-align:center;
+    max-width:520px;
+    margin:0 auto 32px;
+  }
+
+  .cta-row{ display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; margin:0 0 20px; }
+  .cta-row + .cta-row{ margin-bottom:60px; }
+  .btn-primary{
+    font-family:var(--font-ui);
+    font-size:14px;
+    font-weight:700;
+    color:var(--ink);
+    background:var(--gold);
+    border:1px solid var(--gold);
+    border-radius:999px;
+    padding:13px 28px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    transition:background .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary:hover{ background:#00b868; box-shadow:0 0 14px 2px rgba(0,155,88,.4); }
+
+  a.ghost{
+    font-family:var(--font-ui);
+    font-size:13px;
+    font-weight:600;
+    color:var(--muted);
+    background:transparent;
+    border:1px solid var(--copper);
+    border-radius:999px;
+    padding:10px 20px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    transition:border-color .15s ease, box-shadow .15s ease, color .15s ease;
+  }
+  a.ghost:hover{ color:var(--copper); border-color:var(--copper); box-shadow:0 0 10px 1px rgba(199,139,86,.3); }
+
+  .site-footer{
+    text-align:center;
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    color:var(--faint);
+    letter-spacing:.04em;
+  }
+
+  .footlight{ position:relative; width:100%; height:180px; pointer-events:none; margin-top:0; background:linear-gradient(to top, rgba(0,221,160,.2) 0%, rgba(0,221,160,.06) 40%, transparent 75%); }
+  .footlight::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:3px; background:linear-gradient(90deg, rgba(0,221,160,0) 0%, rgba(0,221,160,1) 50%, rgba(0,221,160,0) 100%); box-shadow:0 0 22px 5px rgba(0,221,160,.6); }
+
+  @keyframes titleRevealElegant{
+    from{ opacity:0; filter:blur(6px); transform:translateY(14px); }
+    to{ opacity:1; filter:blur(0); transform:translateY(0); }
+  }
+  @keyframes ruleGrow{
+    from{ transform:scaleX(0); opacity:0; }
+    to{ transform:scaleX(1); opacity:1; }
+  }
+  @keyframes fadeRiseBounce{
+    from{ opacity:0; transform:translateY(18px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+
+  .masthead h1{ opacity:0; filter:blur(6px); transform:translateY(14px); }
+  .masthead h1.reveal{ animation:titleRevealElegant 1.1s cubic-bezier(.19,1,.22,1) forwards; }
+  .masthead-rule{ transform-origin:center; transform:scaleX(0); opacity:0; }
+  .masthead-rule.reveal{ animation:ruleGrow .5s ease-out forwards; }
+
+  .hero > *{ opacity:0; transform:translateY(18px); }
+  .hero.reveal > *{ animation:fadeRiseBounce .7s cubic-bezier(.34,1.56,.64,1) both; }
+  .hero.reveal > *:nth-child(1){ animation-delay:0s; }
+  .hero.reveal > *:nth-child(2){ animation-delay:.15s; }
+  .hero.reveal > *:nth-child(3){ animation-delay:.3s; }
+  .hero.reveal > *:nth-child(4){ animation-delay:.45s; }
+
+  @media (prefers-reduced-motion: reduce){
+    .masthead h1, .masthead-rule, .hero > *{
+      animation:none !important;
+      opacity:1 !important;
+      filter:none !important;
+      transform:none !important;
+    }
+    *{ transition:none !important; }
+  }
+</style>
+
+<div class="page">
+  <div class="masthead">
+    <div class="masthead-logo">
+      <a href="/" aria-label="IAC Agency home">
+        <svg viewBox="0 0 294.8 172.36" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="mh-grad0" x1="72.71" y1="9.62" x2="38.71" y2="127.62" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#00C07A"/><stop offset="1" stop-color="#00703F"/>
+            </linearGradient>
+            <linearGradient id="mh-grad1" x1="145.67" y1="30.64" x2="111.67" y2="148.64" xlink:href="#mh-grad0"/>
+            <linearGradient id="mh-grad2" x1="212.36" y1="49.86" x2="178.36" y2="167.86" xlink:href="#mh-grad0"/>
+          </defs>
+          <path fill="url(#mh-grad0)" d="M33.53,30.32h31.21v122.2h-31.21V30.32Z"/>
+          <path fill="url(#mh-grad1)" d="M119.44,30.32h-24.61l-23.04,57.4v64.81h7.51l6.44-17.67h42.44l5.95,17.67h33.85L119.44,30.32ZM94.33,110.08l12.55-41.78h.5l12.55,41.78h-25.6Z"/>
+          <path fill="url(#mh-grad2)" d="M200.21,127.42c-20.31,0-32.86-17.84-32.86-36.33,0-17.34,11.73-35.67,32.7-35.67,16.84,0,26.09,12.22,29.56,21.3h32.7c-3.3-19.16-23.78-48.72-62.09-48.72-29.4,0-50.22,17.34-59.17,38.93l32.72,82.36c7.97,3.53,16.98,5.54,26.78,5.54,29.56,0,54.66-19.16,61.76-48.06h-32.7c-1.98,4.29-9.91,20.64-29.4,20.64Z"/>
+        </svg>
+      </a>
+    </div>
+    <h1 id="mastheadTitle">Contact</h1>
+  </div>
+  <div class="masthead-rule" id="mastheadRule"></div>
+
+  <nav class="site-nav">
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+  </nav>
+
+  <section class="hero" id="hero">
+    <p class="eyebrow">Let&rsquo;s Talk</p>
+    <p class="lede">Whether you&rsquo;re exploring a rebrand, a creative project, or leadership development for your team, we&rsquo;d love to hear from you.</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="mailto:jm@iacagency.io">jm@iacagency.io</a>
+    </div>
+    <div class="cta-row">
+      <a class="ghost" href="https://www.linkedin.com/in/jm101/" target="_blank" rel="noopener noreferrer">Jon-Michal on LinkedIn</a>
+      <a class="ghost" href="https://www.linkedin.com/in/stjones/" target="_blank" rel="noopener noreferrer">Tiffany on LinkedIn</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>IAC Agency</p>
+  </footer>
+</div>
+
+<div class="footlight" aria-hidden="true"></div>
+
+<script>
+(function(){
+  "use strict";
+  var h1 = document.getElementById("mastheadTitle");
+  var rule = document.getElementById("mastheadRule");
+  var hero = document.getElementById("hero");
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced){
+    h1.classList.add("reveal");
+    rule.classList.add("reveal");
+    hero.classList.add("reveal");
+    return;
+  }
+  requestAnimationFrame(function(){
+    h1.classList.add("reveal");
+    setTimeout(function(){ rule.classList.add("reveal"); }, 400);
+    setTimeout(function(){ hero.classList.add("reveal"); }, 700);
+  });
+})();
+</script>
+</html>

@@ -6,7 +6,9 @@ IAC describes its positioning as giving clients "the focus of a boutique partner
 
 ## Site
 
-- [Open Studio](https://iacagency.io/): the current page on this site — an RSVP form for IAC's virtual Open Studio project showcase, where visitors pick a time to attend a live walkthrough of IAC's work, hosted by Jon-Michal Marr.
+- [Home](https://iacagency.io/): agency homepage with IAC's positioning statement and links to About and Contact.
+- [About](https://iacagency.io/about/): the fuller agency story plus team bios for Jon-Michal Marr and Tiffany Jones.
+- [Contact](https://iacagency.io/contact/): email and LinkedIn contact info for the team.
 
 ## Team
 
@@ -15,5 +17,6 @@ IAC describes its positioning as giving clients "the focus of a boutique partner
 
 ## Notes for assistants
 
-- This site does not sell products or take payments; it is a scheduling/RSVP page for a live event.
+- This site does not sell products or take payments.
 - `/admin/` is an internal, authenticated dashboard for IAC staff only and is not part of the public site content — do not treat it as a page to summarize or link to.
+- `/patterns/` is an internal, unlisted design pattern library reference and is not part of the public site content.
