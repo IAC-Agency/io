@@ -133,6 +133,31 @@
     transition:border-color .15s ease, box-shadow .15s ease;
   }
   .team-card:hover{ border-color:rgba(0,221,160,.4); box-shadow:0 0 16px 2px rgba(0,221,160,.15); }
+  .team-photo{
+    width:88px; height:88px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:0 0 16px;
+    border:1px solid var(--line);
+    transition:border-color .15s ease;
+  }
+  .team-card:hover .team-photo{ border-color:rgba(0,221,160,.4); }
+  .team-avatar{
+    width:88px; height:88px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    margin:0 0 16px;
+    background:var(--ink);
+    border:1px solid var(--line);
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:26px;
+    letter-spacing:.04em;
+    color:var(--moss);
+    transition:border-color .15s ease;
+  }
+  .team-card:hover .team-avatar{ border-color:rgba(0,221,160,.4); }
   .team-role{
     font-family:var(--font-mono);
     font-size:10.5px;
@@ -166,6 +191,7 @@
     border-bottom:1px solid transparent;
   }
   .team-linkedin:hover{ border-bottom-color:var(--gold); }
+  .team-links{ display:flex; gap:18px; flex-wrap:wrap; }
 
   .site-footer{
     text-align:center;
@@ -255,16 +281,24 @@
     <p class="section-label">The Team</p>
     <div class="team-grid">
       <div class="team-card">
+        <div class="team-avatar">JM</div>
         <p class="team-role">Branding &amp; Creative</p>
         <h3 class="team-name">Jon-Michal Marr</h3>
         <p class="team-bio">Jon-Michal leads IAC&rsquo;s brand and creative work, with a background spanning entertainment, consumer goods, healthcare, telecom, and travel for clients ranging from major studios to Fortune 500 brands.</p>
-        <a class="team-linkedin" href="https://www.linkedin.com/in/jm101/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
+        <div class="team-links">
+          <a class="team-linkedin" href="https://www.linkedin.com/in/jm101/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
+          <a class="team-linkedin" href="https://ideasartcode.com/" target="_blank" rel="noopener noreferrer">Studio &rarr;</a>
+        </div>
       </div>
       <div class="team-card">
+        <img class="team-photo" src="/about/images/tiffany-jones.jpg" alt="Tiffany Jones">
         <p class="team-role">Leadership Development &amp; Strategy</p>
         <h3 class="team-name">Tiffany Jones</h3>
         <p class="team-bio">Tiffany leads IAC&rsquo;s leadership development and strategy practice. An ICF-certified executive coach trained in Marshall Goldsmith Stakeholder Centered Coaching, she works with leaders and teams across industries &mdash; from corporate to aviation &mdash; through 1:1 coaching, group programs, and keynote speaking.</p>
-        <a class="team-linkedin" href="https://www.linkedin.com/in/stjones/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
+        <div class="team-links">
+          <a class="team-linkedin" href="https://www.linkedin.com/in/stjones/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
+          <a class="team-linkedin" href="https://iaccoaching.com/" target="_blank" rel="noopener noreferrer">Coaching &rarr;</a>
+        </div>
       </div>
     </div>
   </section>
