@@ -190,6 +190,55 @@
   }
   button.ghost:hover, a.ghost:hover{ color:var(--copper); border-color:var(--copper); box-shadow:0 0 10px 1px rgba(199,139,86,.3); }
 
+  .section-label{
+    font-family:var(--font-mono);
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--faint);
+    margin:0 0 24px;
+    text-align:center;
+  }
+
+  /* three pillars */
+  .pillar-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:28px; margin:0 0 60px; }
+  .pillar-card{ text-align:center; padding:4px; }
+  .pillar-icon{
+    width:52px; height:52px;
+    border-radius:50%;
+    border:1px solid;
+    display:flex; align-items:center; justify-content:center;
+    margin:0 auto 16px;
+    background:var(--surface);
+    transition:box-shadow .2s ease;
+  }
+  .pillar-card:hover .pillar-icon{ box-shadow:0 0 16px 2px currentColor; }
+  .pillar-title{ font-family:var(--font-ui); font-weight:700; font-size:17px; color:var(--paper); margin:0 0 8px; }
+  .pillar-desc{ font-family:var(--font-ui); font-size:13.5px; line-height:1.55; color:var(--muted); margin:0; }
+
+  /* stat strip */
+  .stat-row{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:20px 28px;
+    margin:0 0 60px; padding:32px 20px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .stat{ text-align:center; min-width:80px; }
+  .stat-num{ font-family:var(--font-display); font-weight:400; font-size:clamp(32px,6vw,48px); line-height:1; color:var(--focus); }
+  .stat-label{ font-family:var(--font-mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--faint); margin-top:8px; }
+
+  /* how we work */
+  .steps-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:28px; margin:0 0 60px; }
+  .step-item{ text-align:center; }
+  .step-num{
+    width:32px; height:32px; border-radius:50%;
+    background:var(--gold); color:var(--ink);
+    font-family:var(--font-mono); font-weight:700; font-size:14px;
+    display:flex; align-items:center; justify-content:center;
+    margin:0 auto 14px;
+  }
+  .step-title{ font-family:var(--font-ui); font-weight:700; font-size:15px; color:var(--paper); margin:0 0 6px; }
+  .step-desc{ font-family:var(--font-ui); font-size:12.5px; line-height:1.5; color:var(--muted); margin:0; }
+
   .site-footer{
     text-align:center;
     font-family:var(--font-mono);
@@ -295,6 +344,71 @@
       <a class="ghost" href="/about/">About Us</a>
     </div>
   </section>
+
+  <section>
+    <p class="section-label">What We Do</p>
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="pillar-icon" style="color:var(--gold); border-color:var(--gold);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L22 12L12 22L2 12L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="pillar-title">Branding</h3>
+        <p class="pillar-desc">We build the strategic foundation — positioning, identity, and voice — that gives an organization a brand worth remembering.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon" style="color:var(--copper); border-color:var(--copper);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M10 8.5L16 12L10 15.5V8.5Z" fill="currentColor"/></svg>
+        </div>
+        <h3 class="pillar-title">Creative Production</h3>
+        <p class="pillar-desc">We create the work that brings the brand to life — campaigns, content, and experiences built with a dozens-strong bench of specialists.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon" style="color:var(--focus); border-color:var(--focus);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7H21V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="pillar-title">Leadership Development</h3>
+        <p class="pillar-desc">We develop the leaders who carry it forward, through executive coaching and strategy built on ICF-certified, Marshall Goldsmith Stakeholder Centered methods.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-num">12</div><div class="stat-label">Years In Practice</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-label">Core Partners</div></div>
+    <div class="stat"><div class="stat-num">Dozens</div><div class="stat-label">Specialist Contractors</div></div>
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label">Discipline, Not Three</div></div>
+  </div>
+
+  <section>
+    <p class="section-label">How We Work</p>
+    <div class="steps-grid">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <h3 class="step-title">Discover</h3>
+        <p class="step-desc">We learn your business, your market, and your leadership team.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <h3 class="step-title">Build</h3>
+        <p class="step-desc">We shape the brand and produce the creative work that expresses it.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <h3 class="step-title">Develop</h3>
+        <p class="step-desc">We coach the leaders who carry the brand and the business forward.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">4</div>
+        <h3 class="step-title">Sustain</h3>
+        <p class="step-desc">We stay on as a long-term partner, not a one-off vendor.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-row">
+    <a class="btn-primary" href="/contact/">Get in Touch</a>
+    <a class="ghost" href="/about/">About Us</a>
+  </div>
 
   <footer class="site-footer">
     <p>IAC Agency</p>
