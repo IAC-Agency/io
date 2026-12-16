@@ -486,13 +486,8 @@
   var canvas = document.getElementById("bgCanvas");
   var ctx = canvas.getContext("2d");
 
-  function resize(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-  resize();
-  window.addEventListener("resize", resize);
-
   var PAPER = [233, 233, 220];
   var COPPER = [199, 139, 86];
-  var N = 70;
   var DIST = 150;
   var DIST2 = DIST * DIST;
   var mx = -9999, my = -9999;
@@ -521,7 +516,21 @@
   };
 
   var nodes = [];
-  for (var i = 0; i < N; i++) nodes.push(new Node());
+  function buildNodes(){
+    var density = 100 / (1400 * 900);
+    var count = Math.round(density * canvas.width * canvas.height);
+    count = Math.max(60, Math.min(220, count));
+    nodes = [];
+    for (var i = 0; i < count; i++) nodes.push(new Node());
+  }
+
+  function resize(){
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    buildNodes();
+  }
+  resize();
+  window.addEventListener("resize", resize);
 
   function animate(){
     requestAnimationFrame(animate);
@@ -533,8 +542,8 @@
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    for (var a = 0; a < N; a++){
-      for (var b = a + 1; b < N; b++){
+    for (var a = 0; a < nodes.length; a++){
+      for (var b = a + 1; b < nodes.length; b++){
         var dx = nodes[a].x - nodes[b].x;
         var dy = nodes[a].y - nodes[b].y;
         var d2 = dx * dx + dy * dy;
@@ -556,7 +565,7 @@
       }
     }
 
-    for (var n = 0; n < N; n++){
+    for (var n = 0; n < nodes.length; n++){
       var node = nodes[n];
       node.update();
       var ndx = node.x - mx, ndy = node.y - my;
