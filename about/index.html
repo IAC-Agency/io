@@ -122,6 +122,15 @@
     margin:0 auto 48px;
   }
 
+  .stat-row{
+    display:flex; flex-wrap:wrap; justify-content:center; gap:20px 28px;
+    margin:0 0 60px; padding:32px 20px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .stat{ text-align:center; min-width:80px; }
+  .stat-num{ font-family:var(--font-display); font-weight:400; font-size:clamp(32px,6vw,48px); line-height:1; color:var(--focus); }
+  .stat-label{ font-family:var(--font-mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--faint); margin-top:8px; }
+
   .section-label{
     font-family:var(--font-mono);
     font-size:11px;
@@ -277,6 +286,13 @@
     <p class="eyebrow">Branding, Creative &amp; Leadership Development</p>
     <p class="lede">For twelve years, IAC has partnered with organizations to build their brand, create the work that brings it to life, and develop the leaders who carry it forward. We treat branding, creative production, and executive leadership development as a single discipline rather than three separate services. Our core team is supported by a bench of dozens of specialized contractors. Our clients get the focus of a boutique partner, with the range to match a much larger one.</p>
   </section>
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-num">12</div><div class="stat-label">Years In Practice</div></div>
+    <div class="stat"><div class="stat-num">2</div><div class="stat-label">Core Partners</div></div>
+    <div class="stat"><div class="stat-num">Dozens</div><div class="stat-label">Specialist Contractors</div></div>
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label">Discipline, Not Three</div></div>
+  </div>
 
   <section>
     <p class="section-label">The Team</p>
